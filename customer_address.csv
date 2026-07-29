@@ -1,0 +1,382 @@
+customer_address_id,customer_street,customer_city,customer_zipcode
+1,"H.No. 62, Shankar Road",surat,510799
+2,"H.No. 838, Deo Road",hyderabad,513542
+3,"49/80
+Mistry Circle",mumbai,124118
+4,"H.No. 49, Oza Ganj",gurugram,348740
+5,"64/005, Lala Street",banglore,278680
+6,"H.No. 280, Divan Path",hyderabad,620450
+7,"315
+Ray Circle",gurugram,923226
+8,"563, Dutta Road",gurugram,160733
+9,"H.No. 43
+Bajwa Ganj",ahmedabad,365414
+10,"86/850
+Lal Zila",surat,294019
+11,"H.No. 56
+Vaidya",delhi,169340
+12,"H.No. 883
+Sankar Path",mumbai,159514
+13,"65/648
+Handa Street",gurugram,662994
+14,"04/43
+Nagy Marg",ahmedabad,777387
+15,"14/895, Keer Zila",mumbai,433200
+16,"91, Sachdeva Chowk",surat,936763
+17,"01/632, Shetty Circle",delhi,083172
+18,"88/957
+Thaman",hyderabad,687277
+19,"487
+Maharaj Ganj",surat,714345
+20,"12/23
+Dua Marg",banglore,316658
+21,"03
+Ramachandran Marg",surat,909670
+22,"H.No. 66
+Kannan Circle",gurugram,734670
+23,"H.No. 62
+Datta Chowk",delhi,980699
+24,"H.No. 627, Bedi Street",surat,465375
+25,"46
+Bumb Road",gurugram,708053
+26,"00/330, Dua",gurugram,327193
+27,"45/299
+Gade Zila",delhi,419049
+28,"31
+Kibe",surat,149190
+29,"65/18
+Arora Path",surat,671657
+30,"28, Yohannan Road",ahmedabad,776945
+31,"H.No. 473, Raghavan Chowk",mumbai,507527
+32,"H.No. 45, Majumdar Road",ahmedabad,808313
+33,"83
+Swaminathan Chowk",surat,701436
+34,"H.No. 95, Wali Chowk",hyderabad,568557
+35,"H.No. 43
+Hans Zila",surat,518233
+36,"H.No. 98
+Mandal",banglore,134352
+37,"H.No. 824
+Bhagat Nagar",gurugram,842710
+38,"77
+Gour Path",pune,047116
+39,"H.No. 902
+Modi Street",surat,131869
+40,"67/74, Sanghvi",banglore,499091
+41,"34/123, Borde Street",banglore,206797
+42,"H.No. 344
+Bobal Chowk",mumbai,349361
+43,"24/210, Mohanty Street",delhi,994717
+44,"64/887
+Buch Chowk",surat,906594
+45,"H.No. 399, Luthra Nagar",delhi,902787
+46,"967
+Singhal Zila",hyderabad,565512
+47,"74
+Bansal Marg",pune,715451
+48,"08/76
+Guha Nagar",banglore,859770
+49,"H.No. 82, Sarma Road",gurugram,710932
+50,"08/61
+Comar Ganj",gurugram,712748
+51,"77
+Shan Ganj",delhi,826398
+52,"H.No. 465, Loke Circle",banglore,044997
+53,"87, Natarajan Path",mumbai,886753
+54,"63/60, Solanki Path",delhi,662702
+55,"H.No. 718
+Aurora Chowk",pune,262174
+56,"61/58
+Nadig Marg",delhi,780913
+57,"161
+Sawhney Zila",banglore,240050
+58,"H.No. 56
+Konda Street",surat,869222
+59,"69/37, Dhar",mumbai,374740
+60,"H.No. 82
+Sathe Zila",banglore,594647
+61,"671
+Raj Ganj",mumbai,959440
+62,"H.No. 09
+Taneja Nagar",ahmedabad,439533
+63,"21/047
+Patla Nagar",ahmedabad,214562
+64,"858, Mahajan Circle",gurugram,247451
+65,"H.No. 236
+Pau Circle",mumbai,160481
+66,"H.No. 49
+Prabhu Marg",pune,137098
+67,"31/74
+Dada Marg",delhi,200471
+68,"826, Prabhakar Chowk",ahmedabad,869261
+69,"64/05
+Sawhney Ganj",delhi,735158
+70,"H.No. 643
+Sha Zila",delhi,139005
+71,"931, Johal Circle",pune,933529
+72,"H.No. 22, Krishna Circle",banglore,210205
+73,"50/24, Date Nagar",delhi,681177
+74,"91/78
+Bassi Ganj",mumbai,847007
+75,"17
+Borah Chowk",pune,159212
+76,"98/56
+Wali",ahmedabad,478961
+77,"83/673, Nori Marg",surat,766156
+78,"45/271
+Chada Zila",delhi,161528
+79,"88/51, Pandya Marg",gurugram,604945
+80,"83/27, Chokshi Ganj",pune,585149
+81,"89, Bal",banglore,940244
+82,"H.No. 02
+Rattan Street",hyderabad,120183
+83,"75
+Pingle Street",ahmedabad,459910
+84,"901, Savant Road",ahmedabad,679764
+85,"15/61, Sur Road",hyderabad,840369
+86,"H.No. 343, Kumer Street",mumbai,451076
+87,"683, Pandya Circle",surat,160607
+88,"H.No. 96, Ravel",ahmedabad,641605
+89,"75/16, Kohli Zila",ahmedabad,696816
+90,"53/521
+Comar Circle",banglore,883552
+91,"H.No. 243, Dua Street",ahmedabad,127799
+92,"99/552
+Bir Chowk",pune,774490
+93,"14/77
+Bhandari Nagar",mumbai,541199
+94,"98
+Sengupta Nagar",surat,935978
+95,"H.No. 715, Thaman Zila",gurugram,203778
+96,"H.No. 54, Rege Marg",surat,590515
+97,"64/49, Nath Street",mumbai,192546
+98,"14/86, Datta Path",pune,816850
+99,"H.No. 23
+Sunder Path",mumbai,332214
+100,"88/05, Deep",banglore,962229
+101,"70/653, Mane Chowk",gurugram,738347
+102,"H.No. 97, Manda Chowk",surat,688623
+103,"H.No. 07, Chauhan Path",delhi,814124
+104,"26/13
+Palla Chowk",surat,060685
+105,"15, Bala Ganj",banglore,515220
+106,"27
+Ahluwalia Chowk",gurugram,104328
+107,"H.No. 434
+Batta Zila",pune,369711
+108,"80/89
+Dhawan Ganj",mumbai,460953
+109,"185
+Vora Zila",mumbai,888806
+110,"H.No. 654
+Parikh Nagar",pune,153195
+111,"H.No. 585, Shetty Street",gurugram,722170
+112,"030
+Mukherjee Path",pune,868740
+113,"H.No. 50, Mahajan Path",ahmedabad,156676
+114,"775
+Loke Circle",surat,161692
+115,"H.No. 11
+Merchant Path",banglore,479627
+116,"05
+Saran",pune,401658
+117,"H.No. 297, Date Nagar",banglore,135569
+118,"27/55, Bose Chowk",ahmedabad,928565
+119,"102
+Vasa Chowk",mumbai,681447
+120,"47/31, Borah Street",pune,727155
+121,"84/42, Pathak Street",gurugram,831323
+122,"H.No. 589
+Sibal Path",mumbai,829114
+123,"78/669
+Dass Zila",mumbai,517785
+124,"92/26, Bhakta Circle",gurugram,182422
+125,"35/841
+Hegde Road",surat,842498
+126,"29/92, Nazareth Street",surat,900109
+127,"39/690
+Mann Chowk",pune,473647
+128,"02/767, Jani Chowk",mumbai,592555
+129,"588
+Nagar Zila",pune,371473
+130,"H.No. 046, Sahota",surat,325953
+131,"87, Morar Chowk",delhi,701687
+132,"950, Manda Nagar",ahmedabad,797480
+133,"24, Rau Path",pune,506098
+134,"H.No. 84, Raju Zila",pune,878499
+135,"165, Pau Path",delhi,239868
+136,"H.No. 025, Venkataraman Chowk",surat,729825
+137,"694
+Nayar",pune,888794
+138,"H.No. 551
+Morar Marg",banglore,097499
+139,"09/728, Rai",surat,230913
+140,"56, Sachar Street",surat,368970
+141,"38/57, Puri Circle",ahmedabad,527858
+142,"49/733
+Misra Road",pune,344375
+143,"H.No. 84
+Dara Road",mumbai,986652
+144,"H.No. 415
+Kunda Chowk",hyderabad,733848
+145,"199
+Kibe Ganj",hyderabad,083301
+146,"H.No. 71
+Ahluwalia Street",hyderabad,826773
+147,"H.No. 40
+Kata Zila",ahmedabad,802620
+148,"24
+Andra Nagar",hyderabad,499154
+149,"88/728
+Mahajan Chowk",delhi,315274
+150,"H.No. 549, Gill Ganj",gurugram,966851
+151,"12/275
+Ahuja Ganj",surat,463745
+152,"90/45
+Bhatia Ganj",mumbai,174268
+153,"14/593
+Deol Ganj",gurugram,727956
+154,"33/91
+Sekhon Circle",ahmedabad,851910
+155,"82/25, Sathe Circle",surat,139718
+156,"H.No. 728
+Shan Marg",ahmedabad,908740
+157,"H.No. 03
+Bora",ahmedabad,065180
+158,"04, Gole Marg",delhi,265676
+159,"H.No. 825
+Gokhale Zila",banglore,868230
+160,"H.No. 78, Wali Marg",banglore,633752
+161,"106
+Babu",ahmedabad,331190
+162,"03/06
+Kaur Chowk",hyderabad,830284
+163,"95/995, Mittal Ganj",gurugram,283644
+164,"92/68, Batta Chowk",hyderabad,568566
+165,"H.No. 62, Solanki Circle",pune,334270
+166,"88
+Rama Street",ahmedabad,343517
+167,"H.No. 830
+Purohit Road",pune,990139
+168,"35, Aurora Road",hyderabad,331739
+169,"38, Mandal Path",pune,678544
+170,"77/17
+Jani Path",ahmedabad,556093
+171,"H.No. 489, Sahni",delhi,423536
+172,"85, Suresh Road",banglore,772522
+173,"808
+Borde Nagar",gurugram,006231
+174,"H.No. 387, Bhasin Path",pune,997700
+175,"H.No. 084
+Mangat Circle",ahmedabad,086211
+176,"398, Pandya Road",delhi,461567
+177,"34/101, Raghavan Marg",hyderabad,687002
+178,"65, Chandran",banglore,803397
+179,"H.No. 148
+Bali",ahmedabad,250392
+180,"H.No. 429
+Ramachandran Ganj",gurugram,856218
+181,"H.No. 163
+Oak Zila",hyderabad,999650
+182,"73
+Prashad Path",delhi,629619
+183,"114
+Rai Street",hyderabad,265511
+184,"H.No. 75, Chaudry Road",mumbai,212678
+185,"H.No. 015
+Chander Circle",hyderabad,995604
+186,"18
+Verma Ganj",pune,262244
+187,"21
+Saran Street",hyderabad,464715
+188,"799
+Shankar Ganj",delhi,124065
+189,"H.No. 75
+Deshpande Marg",hyderabad,459375
+190,"54, Kibe Chowk",hyderabad,564651
+191,"82/80, Kadakia Chowk",surat,741672
+192,"426
+Borah Marg",ahmedabad,797968
+193,"05/89
+Chopra Zila",surat,352909
+194,"H.No. 61
+Chaudhari Nagar",hyderabad,438889
+195,"56, Tella Chowk",ahmedabad,250714
+196,"H.No. 125
+Oza Road",surat,738757
+197,"75, Mital Zila",hyderabad,010512
+198,"28/25, Sandhu Circle",gurugram,736226
+199,"H.No. 937
+Sanghvi",surat,603341
+200,"25/53, Comar Chowk",ahmedabad,478596
+201,"15/57
+Gera",surat,499125
+202,"412, Dhaliwal Path",mumbai,866929
+203,"27
+Ghose Circle",mumbai,827422
+204,"90
+Andra Path",gurugram,723688
+205,"76
+Suresh Chowk",delhi,219034
+206,"H.No. 38, Ganguly Road",delhi,797881
+207,"H.No. 85, Barman Circle",ahmedabad,783613
+208,"H.No. 745
+Sarna Zila",pune,133959
+209,"923
+Bhargava Ganj",delhi,958498
+210,"H.No. 44, Loke",ahmedabad,812604
+211,"23/253, Suri Marg",gurugram,294667
+212,"16/845, Sura Chowk",pune,590175
+213,"63/63, Loyal Chowk",pune,545892
+214,"H.No. 00
+Sharaf Zila",mumbai,012770
+215,"242
+Chander Road",hyderabad,541520
+216,"43/611
+Kala Nagar",pune,712938
+217,"H.No. 051
+Deo Marg",banglore,713611
+218,"H.No. 54, Raja Street",ahmedabad,221890
+219,"53, Sabharwal Street",pune,973112
+220,"65/65, Kota Street",pune,413899
+221,"04/389
+Gulati Circle",banglore,640376
+222,"791, Arora Circle",pune,552696
+223,"27/10
+Bir",hyderabad,043006
+224,"86/661
+Yogi Circle",banglore,924141
+225,"856, Bhatti",mumbai,463031
+226,"H.No. 799
+More Nagar",surat,210202
+227,"H.No. 88
+Ganesan Road",pune,524105
+228,"H.No. 81
+Bose Road",pune,778507
+229,"H.No. 24, D’Alia Zila",ahmedabad,380003
+230,"56, Gola Street",hyderabad,086353
+231,"54/195
+Thakkar Zila",ahmedabad,023806
+232,"44, Chadha Path",surat,870534
+233,"93/759
+Hayre Chowk",pune,832060
+234,"50/50, Mohanty Marg",hyderabad,138367
+235,"410, Venkatesh Ganj",banglore,657191
+236,"61/990, De Marg",pune,344565
+237,"43
+Jain Zila",mumbai,291212
+238,"56
+Wason Zila",pune,537474
+239,"H.No. 249, Kale Nagar",delhi,521356
+240,"44/206, Krish Chowk",hyderabad,171210
+241,"236, Chad Path",delhi,994101
+242,"72/151, Shenoy Nagar",banglore,029667
+243,"62, Kala Path",pune,244720
+244,"47/687, Chahal Nagar",banglore,462638
+245,"80/657, Sundaram Circle",gurugram,598564
+246,"H.No. 593, Mand Nagar",pune,078593
+247,"H.No. 334, Bhalla Circle",delhi,396522
+248,"55/90, Dhar Path",hyderabad,937842
+249,"H.No. 103
+Kanda",delhi,087059
+250,"525, Bains Nagar",banglore,292185

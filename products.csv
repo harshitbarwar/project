@@ -1,0 +1,61 @@
+product_id,product_name,category_id,brand_id,store_id
+1,butter,5,1,100
+2,shampoo,1,4,100
+3,dhai,5,12,106
+4,baby soap,2,10,104
+5,wheat,7,3,106
+6,dishwash liquid,3,3,103
+7,pulses,7,2,101
+8,fruits,4,6,105
+9,cheese,5,1,107
+10,milk,5,7,101
+11,cheese,5,11,105
+12,dhai,5,12,101
+13,shampoo,1,5,101
+14,rice,7,2,106
+15,tissue paper,3,11,105
+16,baby powder,2,6,103
+17,soda,6,12,101
+18,dhai,5,9,103
+19,baby soap,2,7,104
+20,tea,6,4,105
+21,wheat,7,4,100
+22,pulses,7,7,104
+23,shampoo,1,10,105
+24,baby soap,2,7,107
+25,baby powder,2,3,103
+26,tea,6,9,104
+27,tea,6,7,106
+28,floor cleaner,3,3,107
+29,lipstick,1,2,102
+30,juice,6,11,106
+31,milk,5,7,106
+32,butter,5,9,104
+33,milk,5,11,101
+34,tea,6,5,105
+35,face wash,1,7,102
+36,fruits,4,12,104
+37,dhai,5,9,101
+38,pulses,7,11,103
+39,baby powder,2,3,100
+40,cheese,5,8,100
+41,face wash,1,5,103
+42,shampoo,1,10,101
+43,moisturizer,1,2,102
+44,baby soap,2,9,102
+45,tissue paper,3,4,103
+46,soda,6,7,105
+47,banana,4,8,101
+48,diapers,2,2,105
+49,sunscreen,1,9,103
+50,dhai,5,1,101
+51,coldrink,6,4,101
+52,face wash,1,2,103
+53,tissue paper,3,4,102
+54,tea,6,10,107
+55,baby soap,2,7,103
+56,lipstick,1,11,106
+57,tissue paper,3,7,107
+58,wheat,7,11,101
+59,moisturizer,1,12,105
+60,wheat,7,4,103
